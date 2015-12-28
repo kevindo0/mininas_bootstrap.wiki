@@ -4,7 +4,9 @@
 
 # Service file
 
-(TBD)
+see `mininas.service` in `overlay/lib/systemd/system` folder
+
+**NOTE:** `&` must be used to put jobs to background, otherwise the console will be hold to service if launching service in terminal.
 
 # Service Control and Log
 
