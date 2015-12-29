@@ -84,7 +84,7 @@ vangogh:1003:
   valid users = +smbshare000 +smbshare000ro
   write list = +smbshare000
 
-  # guest ok has no effect
+  # guest ok has no effect if valid users is set
 ```
 
 # 其他
