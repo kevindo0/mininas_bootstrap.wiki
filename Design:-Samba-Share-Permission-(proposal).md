@@ -84,3 +84,21 @@ read only = yes
 write list = +owner_group
 valid users = +owner_group +ro_group
 ```
+
+# 特别说明
+
+如果选择Option 2：指定用户可读写，其他用户可读，允许匿名访问，在Windows上用户可直接打开该文件夹，但创建、修改、删除文件或文件夹时会报错，提示权限不够；
+
+按照Windows术语，此时需要用户更换登录凭据，使用具有读写权限到用户名密码登录；
+
+登录到方式有两种：对于普通用户，应鼠标右键选择共享文件夹，选择映射网络驱动器，在`映射网络驱动器`对话框中，勾选`使用其他凭据连接`，点击完成后会弹出登录对话框，要求输入用户名和密码；这是在该种配置下、Windows用户可以通过图形化界面修改登录帐号到唯一方法；
+
+（请前端工程师将该说明写入页面的帮助，并配上Windows系统截图）
+
+另外一种更换帐号登录方式只能给开发者使用，打开cmd窗口，输入：
+
+```
+net use <driveletter>: \\<server>\<sharename> /USER:<domain>\<username> <password> /PERSISTENT:YES
+```
+
+**REF:** http://superuser.com/questions/727944/accessing-a-windows-share-with-a-different-username
