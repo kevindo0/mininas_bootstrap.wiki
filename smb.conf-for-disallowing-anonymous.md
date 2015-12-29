@@ -22,6 +22,14 @@
   guest account = nobody
   browseable = yes
 
+[homes]
+  comment = Home Directory
+  browseable = no
+  read only = no
+  create mask = 0775
+  directory mask = 0775
+  valid users = %S
+
 [world-rw-without-guest]
   comment = nothing
   path = /mnt/winsun/smbshare001
