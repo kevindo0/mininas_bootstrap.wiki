@@ -1,3 +1,5 @@
+# 设计
+
 有两个组：smbshare000, smbshare000ro
 
 有四个用户：admin, gauguin, vangogh, davinci
@@ -21,6 +23,23 @@ davinci:1004:
 root:0:root
 vangogh:1003:
 ```
+
+# 预期
+
+在用户访问`\\LEWIS`时，可看到`test`共享文件夹；
+
+用户可选择使用admin, gauguin, vangogh, davinci等帐号登录，权限结果应该为：
+
+* admin可以登录，有读写权限
+* gauguin可以登录，有读写权限
+* vangogh可以登录，只读权限
+* davinci被拒绝登录
+
+# Auto Home
+
+在下述配置文件中因添加了`[homes]` section，成功登录的用户可以看到自己的动态home文件夹，`admin`/`gauguin`/`vangogh`均可成功登录，可看到以用户名命名的文件夹，为Samba根据smb.conf的homes配置自动生成（称autohome）；davinci无法完成一次正常登录，故无法看到autohome文件夹；
+
+# 配置文件
 
 ```
 [global]
@@ -66,3 +85,16 @@ vangogh:1003:
   write list = +smbshare000
   valid users = +smbshare000 +smbshare000ro
 ```
+
+# 其他
+
+Windows上，删除登录凭据的办法是：
+
+先关闭文件浏览器，然后打开cmd，执行：
+
+```
+net use \\LEWIS\test /delete
+klist purge
+```
+
+不是每次都能成功删除，如果不成功请重启windows。
