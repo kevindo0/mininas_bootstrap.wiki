@@ -78,8 +78,7 @@ vangogh:1003:
   comment = nothing
   path = /mnt/winsun/smbshare000
   available = yes
-  ready only = no
-#  guest ok = no
+  ready only = yes
   force user = admin
   force group = smbshare000
   write list = +smbshare000
