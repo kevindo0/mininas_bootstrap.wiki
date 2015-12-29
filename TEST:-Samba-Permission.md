@@ -81,8 +81,10 @@ vangogh:1003:
   ready only = yes
   force user = admin
   force group = smbshare000
-  write list = +smbshare000
   valid users = +smbshare000 +smbshare000ro
+  write list = +smbshare000
+
+  # guest ok has no effect
 ```
 
 # 其他
