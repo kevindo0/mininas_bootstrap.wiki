@@ -40,3 +40,16 @@
 ### 其他数据结构
 
 需提供读写用户列表和只读用户列表
+
+# Share模板配置
+
+### WORLD_RW_WITH_GUEST
+
+### WORLD_RW_WITHOUT_GUEST
+
+### GROUP_RW_OTHER_RO_WITH_GUEST
+
+### GROUP_RW_OTHER_RO_WITHOUT_GUEST
+
+### GROUP_RW_GROUP_RO
+
