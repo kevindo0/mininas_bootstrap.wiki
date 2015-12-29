@@ -81,8 +81,8 @@ write list = +owner_group
 ```
 guest ok = no
 read only = yes
-write list = +owner_group
-valid users = +owner_group +ro_group
+write list = +smbshare%%SID%%
+valid users = +smbshare%%SID%% +smbshare%%SID%%ro
 ```
 
 # 特别说明
