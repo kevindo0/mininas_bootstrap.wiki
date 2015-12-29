@@ -45,11 +45,42 @@
 
 ### WORLD_RW_WITH_GUEST
 
+```
+guest ok = yes
+read only = no
+```
+
 ### WORLD_RW_WITHOUT_GUEST
+
+待验证
+
+```
+guest ok = no
+read only = no
+invalid users = guest (???）
+```
 
 ### GROUP_RW_OTHER_RO_WITH_GUEST
 
+```
+guest ok = yes
+read only = yes
+write list = +owner_group
+```
+
 ### GROUP_RW_OTHER_RO_WITHOUT_GUEST
+
+```
+guest ok = no
+read only = yes
+write list = +owner_group
+```
 
 ### GROUP_RW_GROUP_RO
 
+```
+guest ok = no
+read only = yes
+write list = +owner_group
+valid users = +owner_group +ro_group
+```
