@@ -1,3 +1,4 @@
+```
 [global]
   workgroup = WORKGROUP
   netbios name = LEWIS
@@ -48,3 +49,4 @@
 
   write list = +smbshare004
   valid users = +smbshare004 +smbshare004ro
+```
