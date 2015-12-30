@@ -2,7 +2,7 @@
 
 Source: netatalk official source tarball, version 3.1.7
 
-Target: install tarball.
+Target: install tarball. netatalk-3.1.7.tar.gz
 
 #
 
