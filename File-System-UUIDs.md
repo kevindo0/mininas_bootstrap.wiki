@@ -167,11 +167,11 @@ E: SYSTEMD_READY=0
 E: TAGS=:systemd:
 E: USEC_INITIALIZED=350278
 ```
-------|------
-blkid | udev
-------|------
-LABEL |
-UUID |
-UUID_SUB |
-TYPE |
-------|------
+
+|blkid | udev
+|------|------
+|LABEL | ID_FS_LABEL
+|UUID | ID_FS_UUID
+|UUID_SUB | ID_FS_UUID_SUB
+|TYPE | ID_FS_TYPE
+
