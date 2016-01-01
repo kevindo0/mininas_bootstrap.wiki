@@ -123,4 +123,4 @@ The relevant files and functions are:
 
 `btrfs_read_dev_super` retrieves super block data.
 
-`devid` is retrieved by `btrfs_stack_device_id` and finally the device number is read by `btrfs_super_num_devices`. The latter is defined by macro in `ctree.h`.
+`devid` is retrieved by `btrfs_stack_device_id` and the device number is read by `btrfs_super_num_devices`. The latter is defined by macro in `ctree.h`.
