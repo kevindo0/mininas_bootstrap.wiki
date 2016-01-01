@@ -112,3 +112,15 @@ That is to say, there is no information stored anywhere for all device informati
 Each time the volume is mounted, all (block) devices are scanned to find out all devices for the volume. If there is device missing. The devid for the missing device is **CALCULATED** and the uuid (UUID_SUB) for the missing device can not be found.
 
 This is exactly why we must record devid, UUID_SUB and other useful information of btrfs device in a separate place, to provide useful information about missing device to users.
+
+** btrfs-progs source code **
+
+The relevant files and functions are:
+
+`volume.c` and `volume.h` for volume and device operation.
+
+`btrfs_scan_one_device` scans one device.
+
+`btrfs_read_dev_super` retrieves super block data.
+
+`devid` is retrieved by `btrfs_stack_device_id` and finally the device number is read by `btrfs_super_num_devices`. The latter is defined by macro in `ctree.h`.
