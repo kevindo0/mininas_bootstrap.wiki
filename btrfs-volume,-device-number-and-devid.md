@@ -106,3 +106,9 @@ struct btrfs_dev_item {
 `devid` is the internally recorded devid.
 
 `uuid` is the UUID_SUB for this device and `fsid` is the UUID for the volume.
+
+That is to say, there is no information stored anywhere for all device information of a volume inside one device. 
+
+Each time the volume is mounted, all (block) devices are scanned to find out all devices for the volume. If there is device missing. The devid for the missing device is **CALCULATED** and the uuid (UUID_SUB) for the missing device can not be found.
+
+This is exactly why we must record devid, UUID_SUB and other useful information of btrfs device in a separate place, to provide useful information about missing device to users.
