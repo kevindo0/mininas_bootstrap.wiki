@@ -106,9 +106,66 @@ E: UDISKS_PRESENTATION_NOPOLICY=0
 E: USEC_INITIALIZED=37829
 ```
 
-blkid's `UUID` is udev's `ID_FS_UUID`; blkid's `PARTUUID` is udev's `ID_PART_ENTRY_UUID`, which is the **Partition Table UUID` suffixed by partition number (ude's `ID_PART_ENTRY_NUMBER`).
+blkid's `UUID` is udev's `ID_FS_UUID`; blkid's `PARTUUID` is udev's `ID_PART_ENTRY_UUID`, which is the **Partition Table UUID** suffixed by partition number (ude's `ID_PART_ENTRY_NUMBER`).
 
 # Disk as Btrfs Volume's Device
 
 If the whole disk is used as a btrfs volumes device:
 
+```
+root@winsuntech:~# blkid /dev/sda
+/dev/sda: LABEL="winsun" UUID="cb50fddf-1c13-4080-996f-f01c8e0d35b6" UUID_SUB="eca9659f-ea67-445b-90da-98f67523c52d" TYPE="btrfs"
+root@winsuntech:~# udevadm info /dev/sda
+P: /devices/pci0000:00/0000:00:0e.0/ata2/host1/target1:0:0/1:0:0:0/block/sda
+N: sda
+S: disk/by-id/ata-WDC_WD5000AAKX-60U6AA0_WD-WCC2E4JRRYN1
+S: disk/by-id/wwn-0x50014ee20babc5a0
+S: disk/by-label/winsun
+S: disk/by-uuid/cb50fddf-1c13-4080-996f-f01c8e0d35b6
+E: DEVLINKS=/dev/disk/by-id/ata-WDC_WD5000AAKX-60U6AA0_WD-WCC2E4JRRYN1 /dev/disk/by-id/wwn-0x50014ee20babc5a0 /dev/disk/by-label/winsun /dev/disk/by-uuid/cb50fddf-1c13-4080-996f-f01c8e0d35b6
+E: DEVNAME=/dev/sda
+E: DEVPATH=/devices/pci0000:00/0000:00:0e.0/ata2/host1/target1:0:0/1:0:0:0/block/sda
+E: DEVTYPE=disk
+E: ID_ATA=1
+E: ID_ATA_DOWNLOAD_MICROCODE=1
+E: ID_ATA_FEATURE_SET_PM=1
+E: ID_ATA_FEATURE_SET_PM_ENABLED=1
+E: ID_ATA_FEATURE_SET_SECURITY=1
+E: ID_ATA_FEATURE_SET_SECURITY_ENABLED=0
+E: ID_ATA_FEATURE_SET_SECURITY_ENHANCED_ERASE_UNIT_MIN=88
+E: ID_ATA_FEATURE_SET_SECURITY_ERASE_UNIT_MIN=88
+E: ID_ATA_FEATURE_SET_SMART=1
+E: ID_ATA_FEATURE_SET_SMART_ENABLED=1
+E: ID_ATA_ROTATION_RATE_RPM=7200
+E: ID_ATA_SATA=1
+E: ID_ATA_SATA_SIGNAL_RATE_GEN1=1
+E: ID_ATA_SATA_SIGNAL_RATE_GEN2=1
+E: ID_ATA_WRITE_CACHE=1
+E: ID_ATA_WRITE_CACHE_ENABLED=1
+E: ID_BTRFS_READY=0
+E: ID_BUS=ata
+E: ID_FS_LABEL=winsun
+E: ID_FS_LABEL_ENC=winsun
+E: ID_FS_TYPE=btrfs
+E: ID_FS_USAGE=filesystem
+E: ID_FS_UUID=cb50fddf-1c13-4080-996f-f01c8e0d35b6
+E: ID_FS_UUID_ENC=cb50fddf-1c13-4080-996f-f01c8e0d35b6
+E: ID_FS_UUID_SUB=eca9659f-ea67-445b-90da-98f67523c52d
+E: ID_FS_UUID_SUB_ENC=eca9659f-ea67-445b-90da-98f67523c52d
+E: ID_MODEL=WDC_WD5000AAKX-60U6AA0
+E: ID_MODEL_ENC=WDC\x20WD5000AAKX-60U6AA0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+E: ID_REVISION=18.01H18
+E: ID_SERIAL=WDC_WD5000AAKX-60U6AA0_WD-WCC2E4JRRYN1
+E: ID_SERIAL_SHORT=WD-WCC2E4JRRYN1
+E: ID_TYPE=disk
+E: ID_WWN=0x50014ee20babc5a0
+E: ID_WWN_WITH_EXTENSION=0x50014ee20babc5a0
+E: MAJOR=8
+E: MINOR=0
+E: SUBSYSTEM=block
+E: SYSTEMD_READY=0
+E: TAGS=:systemd:
+E: USEC_INITIALIZED=350278
+```
+
+blkid | udev
