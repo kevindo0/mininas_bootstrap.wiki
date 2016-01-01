@@ -1,3 +1,5 @@
+# Theory
+
 Each btrfs volume has a unique id (uuid), which is stored in the `fsid[BTR_FSID_SIZE]` inside super block.
 
 The device number is stored as the `num_devices` inside super block.
@@ -113,7 +115,7 @@ Each time the volume is mounted, all (block) devices are scanned to find out all
 
 This is exactly why we must record devid, UUID_SUB and other useful information of btrfs device in a separate place, to provide useful information about missing device to users.
 
-**btrfs-progs source code**
+## btrfs-progs source code
 
 The relevant files and functions are:
 
