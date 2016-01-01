@@ -129,8 +129,12 @@ The relevant files and functions are:
 
 # Practice
 
-## Create Volume
+The output of `mkfs.btrfs` changes vehemently between versions. It's not a shell script friendly tool.
 
-There is no need to use `btrfs filesystems show` to retrieve information in volume creation. The output of `mkfs.btrfs` is enough.
+Use `btrfs filesystem show` instead. The trick is to use Perl regex in `grep`:
 
-## 
+`$ btrfs fi show | grep -P "\tdevice"`
+
+This will filter out all irrelevant information.
+
+
