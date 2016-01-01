@@ -52,3 +52,57 @@ struct btrfs_super_block {
 
 However, super block does NOT contain the information of **ALL** devices. Each device just records the device information of **itself**, which is stored in `struct btrfs_dev_item dev_item` field.
 
+This struct is defined as:
+
+```
+struct btrfs_dev_item {
+    /* the internal btrfs device id */
+    __le64 devid;
+
+    /* size of the device */
+    __le64 total_bytes;
+
+    /* bytes used */
+    __le64 bytes_used;
+
+    /* optimal io alignment for this device */
+    __le32 io_align;
+
+    /* optimal io width for this device */
+    __le32 io_width;
+
+    /* minimal io size for this device */
+    __le32 sector_size;
+
+    /* type and info about this device */
+    __le64 type;
+
+    /* expected generation for this device */
+    __le64 generation;
+
+    /*
+     * starting byte of this partition on the device,
+     * to allowr for stripe alignment in the future
+     */
+    __le64 start_offset;
+
+    /* grouping information for allocation decisions */
+    __le32 dev_group;
+
+    /* seek speed 0-100 where 100 is fastest */
+    u8 seek_speed;
+
+    /* bandwidth 0-100 where 100 is fastest */
+    u8 bandwidth;
+
+    /* btrfs generated uuid for this device */
+    u8 uuid[BTRFS_UUID_SIZE];
+
+    /* uuid of FS who owns this device */
+    u8 fsid[BTRFS_UUID_SIZE];
+} __attribute__ ((__packed__));
+```
+
+`devid` is the internally recorded devid.
+
+`uuid` is the UUID_SUB for this device and `fsid` is the UUID for the volume.
