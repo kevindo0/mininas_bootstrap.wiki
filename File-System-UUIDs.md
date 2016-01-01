@@ -170,12 +170,16 @@ E: USEC_INITIALIZED=350278
 
 A comparison:
 
-|blkid | udev
-|------|------
-|LABEL | ID_FS_LABEL
-|UUID | ID_FS_UUID
-|UUID_SUB | ID_FS_UUID_SUB
-|TYPE | ID_FS_TYPE
+```
+------------------------
+blkid   | udev
+------------------------
+LABEL   | ID_FS_LABEL
+UUID    | ID_FS_UUID
+UUID_SUB| ID_FS_UUID_SUB
+TYPE    | ID_FS_TYPE
+------------------------
+```
 
 Notice that there are prefix to all types of UUIDs in udev info, without any ambiguity. For partition table, it's `ID_PART_TABLE`, for partition it's `ID_PART_ENTRY`, and for volume device it's `ID_FS`. 
 
