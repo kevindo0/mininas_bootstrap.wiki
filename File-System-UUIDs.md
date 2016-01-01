@@ -108,7 +108,7 @@ E: USEC_INITIALIZED=37829
 
 blkid's `UUID` is udev's `ID_FS_UUID`; blkid's `PARTUUID` is udev's `ID_PART_ENTRY_UUID`, which is the **Partition Table UUID** suffixed by partition number (ude's `ID_PART_ENTRY_NUMBER`).
 
-# Disk as Btrfs Volume's Device
+# File System (such as Btrfs) Device
 
 If the whole disk is used as a btrfs volumes device:
 
@@ -181,7 +181,9 @@ TYPE    | ID_FS_TYPE
 ------------------------
 ```
 
-Notice that there are prefix to all types of UUIDs in udev info, without any ambiguity. For partition table, it's `ID_PART_TABLE`, for partition it's `ID_PART_ENTRY`, and for volume device it's `ID_FS`. 
+Notice that there are prefixes to all types of UUIDs in udev info. For partition table, `ID_PART_TABLE`, for partition `ID_PART_ENTRY`, and for filesystem device `ID_FS`. 
 
 Also, notice the `DEVTYPE` field in udev info, it's `disk` for disk and `partition` for partition.
+
+The conclusion is that `udevadm info` should be preferably used in shell script. It generates output without ambiguity.
 
