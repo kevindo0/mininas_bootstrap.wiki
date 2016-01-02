@@ -21,3 +21,11 @@
 ./mke2fs -F -t ext4 /dev/mmcblk0p1
 ./mke2fs -F -t ext4 /dev/mmcblk0p2
 ```
+
+# Format ext4 File System
+
+Somebody says latest busybox has ext4 support. I didn't find it.
+
+Get the e2fsprogs source tarball from sourceforge.net. 
+
+Build on jessie, 64bit. `configure` with `LDFLAGS=-static` and `make`. `mke2fs` is located in `misc` folder, unstriped.
