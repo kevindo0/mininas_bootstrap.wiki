@@ -5,7 +5,7 @@ mkdir /mnt/wisnuc/timemachine/12345
 ```
 2.modify permission:
 ```
-chmod 0700 /mnt/wisnuc/timemachine/**12345**
+chmod 0700 /mnt/wisnuc/timemachine/12345
 ```
 3.change the owner and group:
 ```
