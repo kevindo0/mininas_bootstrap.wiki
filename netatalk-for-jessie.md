@@ -13,3 +13,17 @@ chown test10:test10 /mnt/wisnuc/timemachine/12345
 ```
 4.parent folder keep the default permission  
 5.modiry configureation file:    **/usr/local/etc/afp.conf** 
+```
+[Global]
+	ivol preset = default_for_all_vol
+	log file = /var/log/netatalk.log
+[default_for_all_volumes]
+    file perm = 0700
+	directory perm = 0700
+[Homes]
+	basedir regex = /mnt
+[%%TM_FOLDER_NAME%%]
+	path = %%TM_FOLDER_PATH%%
+	time machine = yes
+	vol size limit = %%TM_FOLDER_SIZE%%
+```
