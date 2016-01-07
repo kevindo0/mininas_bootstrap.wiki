@@ -12,3 +12,4 @@ chmod 0700 /mnt/wisnuc/timemachine/12345
 chown test10:test10 /mnt/wisnuc/timemachine/12345
 ```
 4.parent folder keep the default permission  
+5.modiry configureation file **/usr/local/etc/afp.conf** 
