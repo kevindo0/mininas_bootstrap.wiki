@@ -27,3 +27,17 @@ chown test10:test10 /mnt/wisnuc/timemachine/12345
 	time machine = yes
 	vol size limit = %%TM_FOLDER_SIZE%%       //the space for this directory
 ```
+6./etc/mininas/data/configs/afp.json
+```
+{
+	"share":
+	[	
+		{
+			"TM_FOLDER_NAME":"",
+			"TM_FOLDER_PATH":"",
+			"TM_FOLDER_SIZE":""
+		}
+	]
+}
+
+```
