@@ -22,8 +22,8 @@ chown test10:test10 /mnt/wisnuc/timemachine/12345
 	directory perm = 0700
 [Homes]
 	basedir regex = /mnt
-[%%TM_FOLDER_NAME%%]                   //display name of mac client
-	path = %%TM_FOLDER_PATH%%      //the path of directory
+[%%TM_FOLDER_NAME%%]                              //display name of mac client
+	path = %%TM_FOLDER_PATH%%                 //the path of directory
 	time machine = yes
-	vol size limit = %%TM_FOLDER_SIZE%%   //the space for this directory
+	vol size limit = %%TM_FOLDER_SIZE%%       //the space for this directory
 ```
