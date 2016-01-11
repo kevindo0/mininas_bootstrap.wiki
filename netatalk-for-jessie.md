@@ -36,7 +36,7 @@ chown test10:test10 /mnt/wisnuc/timemachine/12345
 			"TM_FOLDER_NAME":"",
 			"TM_FOLDER_PATH":"",
 			"TM_FOLDER_SIZE":"",
-                        "TM_FOLDER_UUID":""
+			"TM_FOLDER_UUID":""
 		}
 	]
 }
