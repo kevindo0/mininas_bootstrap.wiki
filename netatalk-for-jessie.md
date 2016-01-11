@@ -41,3 +41,4 @@ chown test10:test10 /mnt/wisnuc/timemachine/12345
 }
 
 ```
+7、templete at **/etc/mininas/templates/netatalk/global** and **/etc/mininas/templates/netatalk/share**  
