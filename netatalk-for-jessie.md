@@ -42,3 +42,4 @@ chown test10:test10 /mnt/wisnuc/timemachine/12345
 
 ```
 7、templete is **/etc/mininas/templates/netatalk/global** and **/etc/mininas/templates/netatalk/share**  
+8、json file is **/etc/mininas/data/configs/netatalk.json**
