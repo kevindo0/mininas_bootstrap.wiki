@@ -1,6 +1,5 @@
+**$DATAROOT=/etc/mininas/data/root**
 ```
-$DATAROOT=/etc/mininas/data/root
-
 1、netatalk
 		/usr/local/var/netatalk			$DATAROOT/usr/local/var/netatalk
 		/usr/local/etc/afp.conf			$DATAROOT/usr/local/etc/afp.conf	
