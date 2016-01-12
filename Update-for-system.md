@@ -2,12 +2,12 @@
 ```
 1、netatalk
           /usr/local/var/netatalk	           $DATAROOT/usr/local/var/netatalk  
-		/usr/local/etc/afp.conf			$DATAROOT/usr/local/etc/afp.conf	
+          /usr/local/etc/afp.conf                  $DATAROOT/usr/local/etc/afp.conf	
 2、mysql
-	        /var/lib/mysql				$DATAROOT/var/lib/mysql
+          /var/lib/mysql                           $DATAROOT/var/lib/mysql
 3、sanba
-		/etc/samba				$DATAROOT/etc/samba
-		/var/lib/samba				$DATAROOT/var/lib
+          /etc/samba                               $DATAROOT/etc/samba
+          /var/lib/samba                           $DATAROOT/var/lib
 4、proftpd
 		/etc/proftpd				$DATAROOT/etc/proftpd
 5、dlna
