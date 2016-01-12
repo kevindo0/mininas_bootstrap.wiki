@@ -1,4 +1,4 @@
-**$DATAROOT=/etc/mininas/data/root**
+**DATAROOT=/etc/mininas/data/root**
 ```
 1、netatalk
           /usr/local/var/netatalk	           $DATAROOT/usr/local/var/netatalk  
