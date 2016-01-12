@@ -1,7 +1,6 @@
 **$DATAROOT=/etc/mininas/data/root**
-```
 1、netatalk
-		/usr/local/var/netatalk			$DATAROOT/usr/local/var/netatalk
+               /usr/local/var/netatalk	  =======>     $DATAROOT/usr/local/var/netatalk
 		/usr/local/etc/afp.conf			$DATAROOT/usr/local/etc/afp.conf	
 2、mysql
 	        /var/lib/mysql				$DATAROOT/var/lib/mysql
@@ -22,4 +21,3 @@
 8、ssh
 		/etc/ssh				$DATAROOT/etc/ssh
 9、thunder
-```
