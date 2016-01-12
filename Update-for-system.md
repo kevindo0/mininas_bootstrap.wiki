@@ -9,11 +9,11 @@
               /etc/samba                       $DATAROOT/etc/samba
               /var/lib/samba                   $DATAROOT/var/lib
 4、proftpd
-		/etc/proftpd				$DATAROOT/etc/proftpd
+              /etc/proftpd                     $DATAROOT/etc/proftpd
 5、dlna
-		/etc/minidlna.conf			$DATAROOT/etc/minidlna.conf
+              /etc/minidlna.conf               $DATAROOT/etc/minidlna.conf
 6、net
-		/etc/network/interfaces			$DATAROOT/etc/network/interfaces
+             /etc/network/interfaces            $DATAROOT/etc/network/interfaces
 7、data migration
 		/etc/passwd				$DATAROOT/etc/passwd
 		/etc/shadow				$DATAROOT/etc/shadow
